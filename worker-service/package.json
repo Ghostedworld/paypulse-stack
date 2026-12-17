@@ -1,0 +1,8 @@
+{
+  "name": "paypulse-worker",
+  "version": "1.0.0",
+  "main": "worker.js",
+  "dependencies": {
+    "redis": "^4.6.14"
+  }
+}
